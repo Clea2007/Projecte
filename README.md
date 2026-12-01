@@ -1,2 +1,0 @@
-# Projecte
-Projecte Programació II
